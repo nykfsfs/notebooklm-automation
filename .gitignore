@@ -1,6 +1,8 @@
 session.json
 progress.json
+progress_vibe.json
 videos.json
+videos_vibe.json
 screenshots/
 *.pyc
 __pycache__/

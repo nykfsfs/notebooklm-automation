@@ -4,7 +4,7 @@ Step 1: YouTubeチャンネルの動画一覧を古い順に取得してvideos.j
 import json
 import sys
 
-CHANNEL_URL = 'https://www.youtube.com/@remote.kosuke/videos'
+CHANNEL_URL = 'https://www.youtube.com/@ここは対象のyoutubeチャンネルを指定する/videos'
 OUTPUT_FILE = 'videos.json'
 
 

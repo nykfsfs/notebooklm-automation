@@ -14,7 +14,7 @@ from datetime import datetime
 from playwright.sync_api import sync_playwright
 
 # ========== 設定 ==========
-NOTEBOOK_BASE_NAME = 'remote.kosuke 動画ライブラリ'
+NOTEBOOK_BASE_NAME = 'ここはノートブック名を指定する'
 MAX_SOURCES_PER_NOTEBOOK = 50  # NotebookLMの上限
 DELAY_AFTER_ADD = 15           # ソース追加後の待機秒数（処理待ち）
 SESSION_FILE = 'session.json'
