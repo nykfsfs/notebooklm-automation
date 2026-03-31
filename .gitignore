@@ -1,0 +1,7 @@
+session.json
+progress.json
+videos.json
+screenshots/
+*.pyc
+__pycache__/
+zenn記事/
